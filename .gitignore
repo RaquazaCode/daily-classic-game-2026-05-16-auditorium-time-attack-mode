@@ -12,3 +12,4 @@ artifacts/playwright/*
 !artifacts/playwright/shot-4-final-clear.png
 !artifacts/playwright/shot-5-reset-title.png
 !artifacts/playwright/state-3-paused.json
+.vercel/
