@@ -29,17 +29,20 @@ pnpm dev
 - Fill each chamber by routing matching particles into it.
 - Clear all stages before the global timer expires.
 - Particles that drift off-screen count as misses and break the current scoring streak.
-- The beat pulse repeats on a fixed cadence, so timing strong field holds matters.
+- Stage targets are `10` deliveries in `Foyer Spiral`, `7` in `Velvet Run`, and `9` in `Spotlight Vault`.
+- The beat pulse repeats every `2.4s`, stays hot for `0.76s`, and expands the capture field while boosting delivery points.
 
 ## Scoring
 
-- Placeholder until the final scoring rules land.
+- Each delivery is worth `72` base points plus a stage bonus, a streak bonus capped at `+64`, and a `+46` harmony bonus during an active pulse.
+- Clearing a chamber grants a deterministic time-attack bonus based on remaining clock and clear speed.
+- The finish bonus is `18` points per remaining second plus a miss-adjusted vault bonus.
 
 ## Twist
 
 `time-attack mode`
 
-Every stage shares one global countdown, so route quality matters as much as accuracy.
+Every stage shares one `72s` countdown, so route quality matters as much as accuracy. Strong runs capture particles during the harmony pulse instead of simply parking the field near the stream.
 
 ## Verification
 
@@ -48,6 +51,23 @@ Every stage shares one global countdown, so route quality matters as much as acc
 - `pnpm capture`
 - Browser hooks:
   `window.advanceTime(ms)` and `window.render_game_to_text()`
+- Node self-check proof:
+  final score `5597`, time left `42.46s`, best streak `20`, pulse bonuses `9`, final bonus `756`.
+- Browser capture proof:
+  final score `5597`, time left `42.50s`, best streak `20`, pulse bonuses `9`, final bonus `756`.
+- Chamber split:
+  `Foyer Spiral` clear at `18.67s`, `Velvet Run` clear at `5.72s`, `Spotlight Vault` clear at `5.11s`.
+- Pause proof:
+  `artifacts/playwright/state-3-paused.json` freezes elapsed time, score, pointer position, and stage delivery count across the pause window.
+- Action payload:
+  `artifacts/playwright/action_payload.json` records `256` deterministic steps using the required `buttons`, `mouse_x`, `mouse_y`, and `frames` schema.
+- Screenshots:
+  `artifacts/playwright/shot-0-title-start.png`
+  `artifacts/playwright/shot-1-stage-one-route.png`
+  `artifacts/playwright/shot-2-beat-pulse-bend.png`
+  `artifacts/playwright/shot-3-paused.png`
+  `artifacts/playwright/shot-4-final-clear.png`
+  `artifacts/playwright/shot-5-reset-title.png`
 
 ### GIF Captures
 
@@ -59,10 +79,9 @@ Every stage shares one global countdown, so route quality matters as much as acc
 
 ```text
 src/                 game logic, renderer, and automation helpers
-scripts/             self-check and Playwright capture scripts
+scripts/             static dev/build helpers, self-check, and Playwright capture
 tests/               deterministic simulation tests
 artifacts/playwright/ screenshots, state dumps, action payload, and logs
 assets/gifs/         exported GIF clips for the README
 docs/plans/          per-run implementation plan
 ```
-

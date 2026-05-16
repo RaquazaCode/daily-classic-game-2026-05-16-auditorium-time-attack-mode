@@ -1,0 +1,364 @@
+{
+  "before": {
+    "mode": "running",
+    "world": {
+      "width": 1280,
+      "height": 720
+    },
+    "score": 1791,
+    "streak": 7,
+    "bestStreak": 7,
+    "misses": 26,
+    "deliveredTotal": 13,
+    "finalBonus": 0,
+    "timeLimitMs": 72000,
+    "elapsedMs": 22932,
+    "timeLeftMs": 49068,
+    "timeLeftLabel": "49.1s",
+    "pulse": {
+      "active": false,
+      "phaseMs": 1332.000000000371,
+      "intensity": 0,
+      "cycleMs": 2400,
+      "activeMs": 760,
+      "bonusHits": 5
+    },
+    "stage": {
+      "index": 2,
+      "total": 3,
+      "id": "velvet-run",
+      "name": "Velvet Run",
+      "elapsedMs": 4262,
+      "target": 7,
+      "delivered": 3,
+      "fillRatio": 0.42857142857142855,
+      "statusText": "Route 7 particles into Velvet Run.",
+      "bannerMs": 0,
+      "clearTimes": [
+        {
+          "id": "foyer-spiral",
+          "name": "Foyer Spiral",
+          "clearTimeMs": 18669.85714285738,
+          "deliveries": 10,
+          "missesAtClear": 26
+        }
+      ]
+    },
+    "sink": {
+      "x": 1072,
+      "y": 532,
+      "radius": 80
+    },
+    "pointer": {
+      "x": 612,
+      "y": 306,
+      "down": true,
+      "radius": 170,
+      "captureRadius": 118
+    },
+    "emitter": {
+      "x": 178,
+      "y": 164,
+      "spawnIntervalMs": 390
+    },
+    "obstacles": [
+      {
+        "x": 398,
+        "y": 248,
+        "radius": 72
+      },
+      {
+        "x": 624,
+        "y": 302,
+        "radius": 54
+      },
+      {
+        "x": 782,
+        "y": 472,
+        "radius": 76
+      },
+      {
+        "x": 938,
+        "y": 364,
+        "radius": 58
+      }
+    ],
+    "particles": [
+      {
+        "id": 49,
+        "x": 921,
+        "y": 466,
+        "vx": 247.95,
+        "vy": 107.91,
+        "guidedMs": 924,
+        "sparkle": 0
+      },
+      {
+        "id": 50,
+        "x": 832,
+        "y": 426,
+        "vx": 247.38,
+        "vy": 108.82,
+        "guidedMs": 1158,
+        "sparkle": 0
+      },
+      {
+        "id": 51,
+        "x": 746,
+        "y": 389,
+        "vx": 228.83,
+        "vy": 96.13,
+        "guidedMs": 1313,
+        "sparkle": 0
+      },
+      {
+        "id": 52,
+        "x": 652,
+        "y": 353,
+        "vx": 239.46,
+        "vy": 86.11,
+        "guidedMs": 1463,
+        "sparkle": 0
+      },
+      {
+        "id": 53,
+        "x": 194,
+        "y": 252,
+        "vx": -161.55,
+        "vy": 23.65,
+        "guidedMs": 0,
+        "sparkle": 0
+      },
+      {
+        "id": 54,
+        "x": 261,
+        "y": 233,
+        "vx": -170.05,
+        "vy": 5.38,
+        "guidedMs": 0,
+        "sparkle": 0
+      },
+      {
+        "id": 55,
+        "x": 314,
+        "y": 224,
+        "vx": 200.49,
+        "vy": 88.77,
+        "guidedMs": 0,
+        "sparkle": 0
+      },
+      {
+        "id": 56,
+        "x": 239,
+        "y": 189,
+        "vx": 212.27,
+        "vy": 86.19,
+        "guidedMs": 0,
+        "sparkle": 0
+      }
+    ],
+    "particleCount": 8,
+    "events": [
+      {
+        "atMs": 0,
+        "text": "Run started."
+      },
+      {
+        "atMs": 18669.85714285738,
+        "text": "Foyer Spiral cleared in 18.67s."
+      }
+    ],
+    "palette": {
+      "bgTop": "#271019",
+      "bgBottom": "#13090f",
+      "accent": "#ff8e8a",
+      "accentSoft": "#ffc4b8",
+      "chamber": "#fff6ef",
+      "obstacle": "#411724",
+      "trail": "#ff7459"
+    }
+  },
+  "after": {
+    "mode": "paused",
+    "world": {
+      "width": 1280,
+      "height": 720
+    },
+    "score": 1791,
+    "streak": 7,
+    "bestStreak": 7,
+    "misses": 26,
+    "deliveredTotal": 13,
+    "finalBonus": 0,
+    "timeLimitMs": 72000,
+    "elapsedMs": 22932,
+    "timeLeftMs": 49068,
+    "timeLeftLabel": "49.1s",
+    "pulse": {
+      "active": false,
+      "phaseMs": 1332.000000000371,
+      "intensity": 0,
+      "cycleMs": 2400,
+      "activeMs": 760,
+      "bonusHits": 5
+    },
+    "stage": {
+      "index": 2,
+      "total": 3,
+      "id": "velvet-run",
+      "name": "Velvet Run",
+      "elapsedMs": 4262,
+      "target": 7,
+      "delivered": 3,
+      "fillRatio": 0.42857142857142855,
+      "statusText": "Route 7 particles into Velvet Run.",
+      "bannerMs": 0,
+      "clearTimes": [
+        {
+          "id": "foyer-spiral",
+          "name": "Foyer Spiral",
+          "clearTimeMs": 18669.85714285738,
+          "deliveries": 10,
+          "missesAtClear": 26
+        }
+      ]
+    },
+    "sink": {
+      "x": 1072,
+      "y": 532,
+      "radius": 80
+    },
+    "pointer": {
+      "x": 612,
+      "y": 306,
+      "down": true,
+      "radius": 170,
+      "captureRadius": 118
+    },
+    "emitter": {
+      "x": 178,
+      "y": 164,
+      "spawnIntervalMs": 390
+    },
+    "obstacles": [
+      {
+        "x": 398,
+        "y": 248,
+        "radius": 72
+      },
+      {
+        "x": 624,
+        "y": 302,
+        "radius": 54
+      },
+      {
+        "x": 782,
+        "y": 472,
+        "radius": 76
+      },
+      {
+        "x": 938,
+        "y": 364,
+        "radius": 58
+      }
+    ],
+    "particles": [
+      {
+        "id": 49,
+        "x": 921,
+        "y": 466,
+        "vx": 247.95,
+        "vy": 107.91,
+        "guidedMs": 924,
+        "sparkle": 0
+      },
+      {
+        "id": 50,
+        "x": 832,
+        "y": 426,
+        "vx": 247.38,
+        "vy": 108.82,
+        "guidedMs": 1158,
+        "sparkle": 0
+      },
+      {
+        "id": 51,
+        "x": 746,
+        "y": 389,
+        "vx": 228.83,
+        "vy": 96.13,
+        "guidedMs": 1313,
+        "sparkle": 0
+      },
+      {
+        "id": 52,
+        "x": 652,
+        "y": 353,
+        "vx": 239.46,
+        "vy": 86.11,
+        "guidedMs": 1463,
+        "sparkle": 0
+      },
+      {
+        "id": 53,
+        "x": 194,
+        "y": 252,
+        "vx": -161.55,
+        "vy": 23.65,
+        "guidedMs": 0,
+        "sparkle": 0
+      },
+      {
+        "id": 54,
+        "x": 261,
+        "y": 233,
+        "vx": -170.05,
+        "vy": 5.38,
+        "guidedMs": 0,
+        "sparkle": 0
+      },
+      {
+        "id": 55,
+        "x": 314,
+        "y": 224,
+        "vx": 200.49,
+        "vy": 88.77,
+        "guidedMs": 0,
+        "sparkle": 0
+      },
+      {
+        "id": 56,
+        "x": 239,
+        "y": 189,
+        "vx": 212.27,
+        "vy": 86.19,
+        "guidedMs": 0,
+        "sparkle": 0
+      }
+    ],
+    "particleCount": 8,
+    "events": [
+      {
+        "atMs": 0,
+        "text": "Run started."
+      },
+      {
+        "atMs": 18669.85714285738,
+        "text": "Foyer Spiral cleared in 18.67s."
+      },
+      {
+        "atMs": 22932.00000000037,
+        "text": "Paused."
+      }
+    ],
+    "palette": {
+      "bgTop": "#271019",
+      "bgBottom": "#13090f",
+      "accent": "#ff8e8a",
+      "accentSoft": "#ffc4b8",
+      "chamber": "#fff6ef",
+      "obstacle": "#411724",
+      "trail": "#ff7459"
+    }
+  }
+}
